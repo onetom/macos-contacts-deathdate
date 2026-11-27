@@ -1,4 +1,4 @@
-# folkert-deathdate-util
+# macos-contacts-deathdate
 
 macOS Contacts has a Birthday field but no date of death, so Calendar keeps
 announcing birthdays of people who have passed away, and never reminds you of
@@ -17,8 +17,8 @@ the day they died.
 ## Marking a contact as deceased
 
 In Contacts, edit the card and add a date field (Card > Add Field > Date),
-then change its label to the custom label `died` (`death` and `deceased` also
-work; see `--labels`). Leave the Birthday field as it is. The year is optional.
+then change its label to the custom label `died` (`death`, `deceased` and
+BusyCal's `death date` also work; see `--labels`). Leave the Birthday field as it is. The year is optional.
 
 ## Build and run
 

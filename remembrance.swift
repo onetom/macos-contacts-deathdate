@@ -1,7 +1,7 @@
 // remembrance: generate a calendar of birthdays and death anniversaries from Contacts.
 //
 // A contact counts as deceased when it has a custom date whose label is one of
-// --labels (default: died, death, deceased). The built-in Birthday field stays
+// --labels (default: died, death, deceased, death date). The built-in Birthday field stays
 // the source for the birth date.
 //
 // Only events created by this tool (marked with an x-remembrance:// URL) are
@@ -15,7 +15,8 @@ let marker = "x-remembrance"
 
 struct Options {
     var calendarName = "Remembrance"
-    var deathLabels: Set<String> = ["died", "death", "deceased"]
+    // "death date" is the label BusyCal recognizes.
+    var deathLabels: Set<String> = ["died", "death", "deceased", "death date"]
     var alertOffset: TimeInterval? = 9 * 3600  // seconds after midnight of the day
     var dryRun = false
     var deceasedBirthdays = true
@@ -52,7 +53,8 @@ let usage = """
     usage: remembrance [options]
       --calendar NAME        calendar to manage (default: Remembrance; created if missing)
       --labels A,B,C         contact date labels that mean "date of death"
-                             (default: died,death,deceased; case-insensitive)
+                             (default: died,death,deceased,death date;
+                             case-insensitive)
       --alert HH:MM|none     alert time on the day (default: 09:00)
       --skip-deceased-birthdays
                              no birthday events for deceased contacts
