@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>local.remembrance-calendar</string>
+	<key>CFBundleName</key>
+	<string>remembrance</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Reads birthdays and dates of death to build the Remembrance calendar.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Creates and updates events in the Remembrance calendar.</string>
+</dict>
+</plist>
