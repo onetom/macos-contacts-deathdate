@@ -57,3 +57,7 @@ To pass options to the nightly job, add them to `ProgramArguments` in
 - The calendar is created in the account of your default calendar, so with
   iCloud it syncs to all devices.
 - Feb 29 dates fall on Feb 28 in non-leap years.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
